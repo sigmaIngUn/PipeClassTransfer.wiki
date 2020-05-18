@@ -9,6 +9,8 @@ Base-Type for Pipe-Class Components
 ### Attribute *Material* of Type string
 ### Attribute *Length* of Type decimal
 ### Attribute *V* of Type decimal
+### Attribute *GroupId* of Type string
+Defines a Group-Id which is shared with all Components of a [[Group]].
 
 ## Extension Types
 
