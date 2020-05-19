@@ -4,6 +4,11 @@ Back to [[Components]]
 
 Base-Type for Pipe-Class Components
 
+### Attributes and Elements
+| Kind | Name | Type | Description |
+| ---- | ---- | ---- | ----------- |
+|Attribute|Desc|string|Description of the Component|
+
 ### Attribute *Desc* of Type string
 Description of the Component
 ### Attribute *Standard* of Type string
