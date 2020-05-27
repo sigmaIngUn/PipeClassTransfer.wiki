@@ -2,6 +2,11 @@ Back to [[Home]]
 
 ## Type PipeClassTransferData
 
-### Element *PipeClasses* of Type [[PipeClasses]]
-### Attribute *FileVersion* of Type Integer
-### Attribute *Unit* of Type [[UnitOfMeasure]]
+Root-Element of the XML-Document
+
+### Attributes and Elements
+| Kind      | Name        | Type              | Description                             |
+| --------- | ----------- | ----------------- | --------------------------------------- |
+| Element   | PipeClasses | [[PipeClasses]]   | List of Pipe-Classes                    |
+| Attribute | FileVersion | Integer           | Version of this Schema                  |
+| Attribute | Unit        | [[UnitOfMeasure]] | The unit of Measure used for Data Input |
