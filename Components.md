@@ -2,4 +2,10 @@ Back to [[PipeClassData]]
 
 ## Type Components
 
-### Element *Component* of Type [[Component]]
+Container-Element for [[Component]]
+
+### Attributes and Elements
+
+| Kind    | Name      | Type          | Description            |
+| ------- | --------- | ------------- | ---------------------- |
+| Element | Component | [[Component]] | List of [[Component]]s |

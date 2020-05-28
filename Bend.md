@@ -5,6 +5,10 @@ Back to [[Pipe]]
 
 Type to describe input values for bend Pipes and elbows, extends [[Pipe]].
 
-### Attribute *Si* of Type decimal
-### Attribute *So* of Type decimal
-### Attribute *Radius* of Type decimal
+### Attributes and Elements
+
+| Kind      | Name   | Type    | Description             |
+| --------- | ------ | ------- | ----------------------- |
+| Attribute | Si     | decimal | Wall-thickness intrados |
+| Attribute | So     | decimal | Wall-thickness extrados |
+| Attribute | Radius | decimal | Bending radius          |

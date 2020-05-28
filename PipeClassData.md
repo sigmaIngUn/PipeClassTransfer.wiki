@@ -2,5 +2,8 @@ Back to [[PipeClasses]]
 
 ## Type PipeClassData
 
-### Attribute *Description* of Type string
-### Element *Components* of Type [[Components]]
+### Attributes and Elements
+| Kind      | Name        | Type           | Description                               |
+| --------- | ----------- | -------------- | ----------------------------------------- |
+| Element   | Components  | [[Components]] | List of [[Component]]s of this Pipe-Class |
+| Attribute | Description | string         | Description of Pipe-Class                 |

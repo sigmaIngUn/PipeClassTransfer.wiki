@@ -3,16 +3,20 @@ Back to [[Component]]
 ## Type Pipe
 Type to describe input values for straight Pipes, extends [[Component]].
 
-### Attribute *S* of Type decimal
-### Attribute *Dimension* of Type string
-### Attribute *Do* of Type decimal
-### Attribute *DoNo* of Type string
-Outer-diameter standard row or bending radius standard row.
-### Attribute *C_Mill* of Type decimal
-### Attribute *C_Mill_Percent* of Type integer
-### Attribute *C_Allowance* of Type decimal
+### Attributes and Elements
+
+| Kind      | Name           | Type    | Description                                                 |
+| --------- | -------------- | ------- | ----------------------------------------------------------- |
+| Attribute | S              | decimal | Wall-Thickness                                              |
+| Attribute | Dimension      | string  | Pipe dimension Name for identification                      |
+| Attribute | Do             | decimal | Outside-Diameter                                            |
+| Attribute | DoNo           | string  | Outer-diameter standard row or bending radius standard row. |
+| Attribute | C_Mill         | decimal | Mill-Tolerance value                                        |
+| Attribute | C_Mill_Percent | integer | Switch if C_Mill was calculated from %                      |
+| Attribute | C_Allowance    | decimal | Add. allowance                                              |
 
 ## Extension Types
-
-### Type [[Bend]]
+| Name     | Use                                         |
+| -------- | ------------------------------------------- |
+| [[Bend]] | Describes input values for Bends and Elbows |
 
