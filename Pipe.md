@@ -5,15 +5,16 @@ Type to describe input values for straight Pipes, extends [[Component]].
 
 ### Attributes and Elements
 
-| Kind      | Name           | Type    | Description                                                 |
-| --------- | -------------- | ------- | ----------------------------------------------------------- |
-| Attribute | S              | decimal | Wall-Thickness                                              |
-| Attribute | Dimension      | string  | Pipe dimension Name for identification                      |
-| Attribute | Do             | decimal | Outside-Diameter                                            |
-| Attribute | DoNo           | string  | Outer-diameter standard row or bending radius standard row. |
-| Attribute | C_Mill         | decimal | Mill-Tolerance value                                        |
-| Attribute | C_Mill_Percent | integer | Switch if C_Mill was calculated from %                      |
-| Attribute | C_Allowance    | decimal | Add. allowance                                              |
+| Kind      | Name            | Type            | Description                                                 |
+| --------- | --------------- | --------------- | ----------------------------------------------------------- |
+| Element   | C_Mill_Standard | [[StandardRef]] | Mill-Tolerance Standard Definition                          |
+| Attribute | S               | decimal         | Wall-Thickness                                              |
+| Attribute | Dimension       | string          | Pipe dimension Name for identification                      |
+| Attribute | Do              | decimal         | Outside-Diameter                                            |
+| Attribute | DoNo            | string          | Outer-diameter standard row or bending radius standard row. |
+| Attribute | C_Mill          | decimal         | Mill-Tolerance value                                        |
+| Attribute | C_Mill_Percent  | integer         | Switch if C_Mill was calculated from %                      |
+| Attribute | C_Allowance     | decimal         | Add. allowance                                              |
 
 ## Extension Types
 | Name     | Use                                         |
