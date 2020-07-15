@@ -2,6 +2,8 @@ Back to [[PipeClasses]]
 
 ## Type PipeClassData
 
+Contains the Pipe-Class data
+
 ### Attributes and Elements
 | Kind      | Name        | Type           | Description                               |
 | --------- | ----------- | -------------- | ----------------------------------------- |
