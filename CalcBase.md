@@ -1,4 +1,4 @@
-## Known Calculation STandars
+## Known Calculation Standars
 This is a List supported calculation standards
 
 | Key | Description |

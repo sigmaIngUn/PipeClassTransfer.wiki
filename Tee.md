@@ -16,3 +16,4 @@ Type to describe input values for Tees, extends [[Component]].
 | Attribute | WidthPad     | decimal      | Width of reinforcement-pad                |
 | Attribute | ThicknessPad | decimal      | Thickness of reinforcement-pad            |
 | Attribute | StrPipeUteil | decimal      | Allowed utilization of straight pipe      |
+| Attribute | TypeOfBranch | integer      | Type of the Branch, one of [[TypeOfTee]]       |
