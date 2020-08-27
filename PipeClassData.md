@@ -8,4 +8,5 @@ Contains the Pipe-Class data
 | Kind      | Name        | Type           | Description                               |
 | --------- | ----------- | -------------- | ----------------------------------------- |
 | Element   | Components  | [[Components]] | List of [[Component]]s of this Pipe-Class |
+| Element   | Loadcases  | [[Loadcases]] | List of [[Loadcases]] of this Pipe-Class |
 | Attribute | Description | string         | Description of Pipe-Class                 |

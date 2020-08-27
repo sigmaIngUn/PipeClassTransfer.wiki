@@ -12,3 +12,4 @@ Type to describe input values for bend Pipes and elbows, extends [[Pipe]].
 | Attribute | Si     | decimal | Wall-thickness intrados |
 | Attribute | So     | decimal | Wall-thickness extrados |
 | Attribute | Radius | decimal | Bending radius          |
+| Attribute | Type            | integer  | Type of Bend, Bend = 1, Elbow = 2  |

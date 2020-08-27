@@ -12,3 +12,4 @@ Type to describe input values for reducers, extends [[Component]].
 | Attribute | StrPipeUtil     | integer  | Allowed utilization of straight pipe            |
 | Attribute | Alpha           | decimal  | Half Cone-Angle                                 |
 | Attribute | Type            | integer  | Type of reducer, Concentric = 1, Excentric = 2  |
+| Attribute | HasKnuckle            | integer  | Switch if the Reducer has knuckles  |

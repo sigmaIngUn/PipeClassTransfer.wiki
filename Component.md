@@ -14,6 +14,7 @@ Base-Type for Pipe-Class Components
 | Attribute | Length      | decimal         | Length of component              |
 | Attribute | V           | decimal         | Welding-factor                   |
 | Attribute | GroupId     | guid            | [[Group]] ID of this Component.  |
+| Attribute | CalcBase     | string            | Calculation Base for this Component. One of [[CalcBase]] |
 
 ## Extension Types
 
