@@ -2,7 +2,7 @@
   * [[PipeClassData]]
     * [[Component]]
       * ([[Material]])
-      * ([[StandardRef]])
+      * ([[StandardDef]])
       * [[Pipe]]
       * [[Bend]]
       * [[Tee]]
