@@ -1,6 +1,6 @@
 Back to [[Component]]
 
-## Type StandardRef
+## Type StandardDef
 
 Standard Definition
 

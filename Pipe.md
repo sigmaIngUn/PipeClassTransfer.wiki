@@ -7,7 +7,7 @@ Type to describe input values for straight Pipes, extends [[Component]].
 
 | Kind      | Name            | Type            | Description                                                 |
 | --------- | --------------- | --------------- | ----------------------------------------------------------- |
-| Element   | C_Mill_Standard | [[StandardRef]] | Mill-Tolerance Standard Definition                          |
+| Element   | C_Mill_Standard | [[StandardDef]] | Mill-Tolerance Standard Definition                          |
 | Attribute | S               | decimal         | Wall-Thickness                                              |
 | Attribute | Dimension       | string          | Pipe dimension Name for identification                      |
 | Attribute | Do              | decimal         | Outside-Diameter                                            |

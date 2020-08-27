@@ -10,7 +10,7 @@ Base-Type for Pipe-Class Components
 | Element   | Material    | [[Material]]    | Definition of Material           |
 | Attribute | ComponentId | guid            | Unique Id of the Component       |
 | Attribute | Desc        | string          | Description of the Component     |
-| Attribute | Standard    | [[StandardRef]] | Definition of Component-Standard |
+| Attribute | Standard    | [[StandardDef]] | Definition of Component-Standard |
 | Attribute | Length      | decimal         | Length of component              |
 | Attribute | V           | decimal         | Welding-factor                   |
 | Attribute | GroupId     | guid            | [[Group]] ID of this Component.  |
