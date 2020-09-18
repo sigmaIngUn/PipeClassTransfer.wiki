@@ -1,7 +1,7 @@
 Back to [[Component]]
 
 ## Type Tee
-Type to describe input values for Tees, extends [[Component]].
+Type to describe input values for Tees and Branches, extends [[Component]].
 
 ### Attributes and Elements
 
