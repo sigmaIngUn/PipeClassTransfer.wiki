@@ -1,0 +1,7 @@
+## Type Blank
+Type to describe input values for Blanks, extends [Pipe](https://github.com/sigmaIngUn/PipeClassTransfer/wiki/Pipe)
+
+|Kind|Name|Type|Description|
+|---|---|---|---|
+|Attribute|DN|decimal|Nominal diameter of the blank|
+|Attribute|PN|decimal|Nominal pressure|
