@@ -7,3 +7,5 @@
       * [[Bend]]
       * [[Tee]]
       * [[Reducer]]
+      * [[Blank]]
+      * [[Caps]]
