@@ -1,5 +1,5 @@
 ## Type Blank
-Type to describe input values for Blanks, extends [Pipe](https://github.com/sigmaIngUn/PipeClassTransfer/wiki/Component)
+Type to describe input values for Blanks, extends [Component](https://github.com/sigmaIngUn/PipeClassTransfer/wiki/Component)
 
 |Kind|Name|Type|Description|
 |---|---|---|---|
