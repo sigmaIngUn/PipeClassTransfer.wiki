@@ -13,4 +13,4 @@ Type to describe input values for bend Pipes and elbows, extends [[Pipe]].
 | Attribute | So     | decimal | Wall-thickness extrados |
 | Attribute | Radius | decimal | Bending radius          |
 | Attribute | Type            | integer  | Type of Bend, Bend = 1, Elbow = 2  |
-| Attribute | StrPipeUtil     | integer  | Allowed utilization of straight pipe            |
+| Attribute | StrPipeUtil     | decimal | Allowed utilization of straight pipe            |
