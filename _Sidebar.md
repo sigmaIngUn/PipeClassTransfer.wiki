@@ -8,4 +8,4 @@
       * [[Tee]]
       * [[Reducer]]
       * [[Blank]]
-      * [[Caps]]
+      * [[Cap]]
