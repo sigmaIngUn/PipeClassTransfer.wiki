@@ -4,7 +4,7 @@ Back to [[Component]]
 Type to describe input values for Tees and Branches, extends [[Component]].
 
 ### Notes to Length-Attributes
-The Run.Length is the whole length of the run
+The Run.Length is the whole length of the run  
 The Branch.Length is the length of the branch, measured from the intersection of the centerline of the run, with the centerline of the branch to the end of the branch.
 
 ### Attributes and Elements
