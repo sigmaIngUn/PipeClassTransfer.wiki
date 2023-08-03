@@ -10,3 +10,4 @@
         * [[Reducer]]
         * [[Blank]]
         * [[Cap]]
+* [[IAllowanceTolerance]]
