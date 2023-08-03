@@ -1,11 +1,12 @@
 * [[PipeClassTransferData]]
   * [[PipeClassData]]
-    * [[Component]]
-      * ([[Material]])
-      * ([[StandardDef]])
-      * [[Pipe]]
-      * [[Bend]]
-      * [[Tee]]
-      * [[Reducer]]
-      * [[Blank]]
-      * [[Cap]]
+    * [[PipeClasses]]
+      * [[Component]]
+        * ([[Material]])
+        * ([[StandardDef]])
+        * [[Pipe]]
+        * [[Bend]]
+        * [[Tee]]
+        * [[Reducer]]
+        * [[Blank]]
+        * [[Cap]]
