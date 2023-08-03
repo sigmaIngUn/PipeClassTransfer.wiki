@@ -14,7 +14,7 @@ The Branch.Length is the length of the branch, measured from the intersection of
 | Element   | MaterialPad  | [[Material]] | Material of reinforcement-pad             |
 | Element   | Run          | [[Pipe]]     | Holds the data of the Tees run pipe       |
 | Element   | Branch       | [[Pipe]]     | Holds the data of the Tees branch pipe    |
-| Attribute | Reinf        | integer      | Switch if component has reinforcement pad |
+| Attribute | Reinf        | integer      | Switch if component has reinforcement pad (1=reinforced, 0=unreinforced) |
 | Attribute | InternalProj | decimal      | Internal projection                       |
 | Attribute | Extruded     | integer      | Switch if Tee is extruded                 |
 | Attribute | WidthPad     | decimal      | Width of reinforcement-pad                |
