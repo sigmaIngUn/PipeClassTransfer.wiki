@@ -1,6 +1,6 @@
 * [[PipeClassTransferData]]
-  * [[PipeClassData]]
-    * [[PipeClasses]]
+  * [[PipeClasses]]
+    * [[PipeClassData]]
       * [[Component]]
         * ([[Material]])
         * ([[StandardDef]])
