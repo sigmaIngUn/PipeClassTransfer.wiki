@@ -11,4 +11,5 @@
         * [[Blank]]
         * [[Cap]]
         * [[Flange]]
+          * [[TypeOfFlange]]
 * [[IAllowanceTolerance]]
