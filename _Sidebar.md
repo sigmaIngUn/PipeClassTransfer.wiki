@@ -10,4 +10,5 @@
         * [[Reducer]]
         * [[Blank]]
         * [[Cap]]
+        * [[Flange]]
 * [[IAllowanceTolerance]]
