@@ -9,4 +9,4 @@ Type to describe input values for Blanks, extends [Component](https://github.com
 |Attribute|Type|integer|Type of the Blank, one of [[TypeOfBlank]]|
 
 
-Implements all of [[IAllowanceTolerance]]-Interface and [[IWallThickness]]-Interface.
+Implements all of [[IAllowanceTolerance]]-Interface.
