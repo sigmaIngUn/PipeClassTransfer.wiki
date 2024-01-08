@@ -1,4 +1,4 @@
-## Type Blank
+## Type Flange
 Type to describe input values for Flange, extends [Component](https://github.com/sigmaIngUn/PipeClassTransfer/wiki/Component)
 
 |Kind|Name|Type|Description|
