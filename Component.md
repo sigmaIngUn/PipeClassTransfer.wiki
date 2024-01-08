@@ -27,3 +27,4 @@ Base-Type for Pipe-Class Components
 | [[Reducer]] |                    |
 | [[Cap]]     |                    |
 | [[Blank]]   |                    |
+| [[Flange]]   |                    |
