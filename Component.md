@@ -16,6 +16,8 @@ Base-Type for Pipe-Class Components
 | Attribute | GroupId     | guid            | [[Group]] ID of this Component.  |
 | Attribute | CalcBase     | string            | Calculation Base for this Component. One of [[CalcBase]] |
 | Attribute | Dimension        | string          | Dimension name for identification     |
+| Attribute | Dimension        | string          | Dimension name for identification     |
+| Attribue  | Schedule         | string          | Actual Schedule of the Component |
 
 ## Extension Types
 
